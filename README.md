@@ -3,6 +3,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-REST%20API-009688?style=flat&logo=fastapi&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-Classifier-EC6C00?style=flat)
 ![Swagger UI](https://img.shields.io/badge/Swagger%20UI-Verified-85EA2D?style=flat&logo=swagger&logoColor=black)
+
 An end-to-end machine learning pipeline and real-time REST API built to detect fraudulent credit card transactions under severe class imbalance (578:1 legitimate-to-fraud ratio).
 
 ## Model Performance (Unseen Test Set)
