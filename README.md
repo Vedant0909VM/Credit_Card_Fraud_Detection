@@ -35,6 +35,7 @@ An end-to-end machine learning pipeline and real-time REST API built to detect f
 
 ## Live API Verification
 ![Live API Prediction Output](screenshots/api_test.png)
+![FastAPI Swagger UI Prediction](screenshots/swagger_predict.png)
 
 ## How to Run Locally
 
